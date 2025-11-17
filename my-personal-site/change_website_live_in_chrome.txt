@@ -1,0 +1,9 @@
+Go to website in Chrome
+Switch to developer's tools
+got to Console tab
+write inside: document.body.contentEditable=true
+hit enter
+then you can edit webpage live in Chrome
+
+
+>> to save it: save webpage after changes and use file for your website! ;)
